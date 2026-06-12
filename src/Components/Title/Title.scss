@@ -1,0 +1,17 @@
+.title{
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 3px;
+    .text1{
+        color:rgba(51, 51, 51, 0.7);
+        
+        .text2{
+            color:rgba(51, 51, 51, 0.9);
+            font-weight:500;
+            margin-left: 5px;
+        }
+        
+    }
+}
+
+

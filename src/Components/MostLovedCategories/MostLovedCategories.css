@@ -1,0 +1,38 @@
+.most-loved-categories {
+  margin-block: 50px;
+}
+.most-loved-categories .most-loved-categories-text {
+  text-align: center;
+  font-size: x-large;
+  padding-block: 8px;
+}
+.most-loved-categories .most-loved-categories-text .most-loved-categories-subnote {
+  margin: auto;
+  font-size: 16px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.most-loved-categories .most-loved-categories-products {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 50px;
+}
+
+@media screen and (max-width: 854px) {
+  .most-loved-categories .most-loved-categories-products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 550px) {
+  .most-loved-categories .most-loved-categories-products {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 390px) {
+  .most-loved-categories .most-loved-categories-products {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}/*# sourceMappingURL=MostLovedCategories.css.map */

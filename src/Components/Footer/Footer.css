@@ -1,0 +1,80 @@
+.footer {
+  margin-top: 100px;
+}
+.footer .footer-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr;
+  align-items: start;
+  gap: 14px;
+  margin-block: 20px;
+  font-size: 16px;
+}
+.footer .footer-container .footer-leftside img {
+  width: 90x;
+  height: 40px;
+  margin-bottom: 5px;
+}
+.footer .footer-container .footer-leftside .footer-leftside-text {
+  max-width: 500px;
+  color: rgba(51, 51, 51, 0.7);
+  font-size: 14px;
+}
+.footer .footer-container .footer-middle .footer-middle-title {
+  font-size: small;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.footer .footer-container .footer-middle .footer-middle-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 1px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.footer .footer-container .footer-middle .footer-middle-list li:hover {
+  color: palevioletred;
+  cursor: pointer;
+}
+.footer .footer-container .footer-rightside .footer-rightside-title {
+  font-size: small;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.footer .footer-container .footer-rightside .footer-rightside-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 1px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.footer .footer-container .footer-rightside .footer-rightside-list li:hover {
+  color: palevioletred;
+  cursor: pointer;
+}
+.footer .footer-copyright .footer-copyright-text {
+  padding-block: 5px;
+  font-size: small;
+  text-align: center;
+  color: rgba(51, 51, 51, 0.7);
+}
+
+@media screen and (max-width: 640px) {
+  .footer .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+  }
+  .footer .footer-container .footer-leftside .footer-leftside-text {
+    width: 100%;
+  }
+  .footer .footer-container .footer-middle .footer-middle-title {
+    margin-bottom: 10px;
+  }
+  .footer .footer-container .footer-rightside .footer-rightside-title {
+    margin-bottom: 10px;
+  }
+}/*# sourceMappingURL=Footer.css.map */

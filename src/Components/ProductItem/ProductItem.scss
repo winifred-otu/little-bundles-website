@@ -1,0 +1,26 @@
+.product-item{
+    color:rgba(51, 51, 51, 0.7);
+    width: 100%;
+    margin-top:10px; //20px
+    cursor:pointer;
+    .product-item-image-container{
+        overflow: hidden;
+        width:100%;
+        .product-item-img{
+            transition: .3s ease-in-out;
+            width:100%;
+            &:hover{
+                transform: scale(1.1);
+                -webkit-transform:scale(1.1) ;
+            }
+        }
+    }
+    .product-item-name{
+        padding:3px 0 1px 0;
+        font-size: 13px;
+    }
+    .product-item-currency{
+        font-size: 13px;
+        font-weight: 500;
+    }
+}

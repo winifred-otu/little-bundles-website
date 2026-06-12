@@ -1,0 +1,238 @@
+.hero {
+  display: flex;
+  border: 2px solid rgba(51, 51, 51, 0.3);
+  width: 100%;
+}
+.hero .hero-leftside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-basis: 50%;
+  gap: 25px;
+  color: rgba(51, 51, 51, 0.9);
+}
+.hero .hero-leftside .hero-leftside-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.hero .hero-leftside .welcome-note {
+  font-family: prata-regular;
+  font-size: 38px;
+}
+.hero .hero-leftside .welcome-subnote {
+  font-size: 20px;
+}
+.hero .hero-leftside .welcome-description {
+  font-size: 15px;
+  text-align: center;
+  padding: 0 10px;
+  max-width: 480px;
+  color: rgba(51, 51, 51, 0.6);
+}
+.hero .hero-leftside button {
+  padding: 10px;
+  background-color: #f6f6f6;
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  color: rgba(51, 51, 51, 0.9);
+}
+.hero .hero-leftside button:hover {
+  background-color: palevioletred;
+  color: #f6f6f6;
+  border: 1px solid #f6f6f6;
+}
+.hero .hero-rightside {
+  height: 350px;
+  flex-basis: 50%;
+}
+.hero .hero-rightside .hero-images {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.hero .hero-rightside .hero-images img {
+  flex-basis: 50%;
+  width: 50%;
+  height: 100%;
+}
+
+@media screen and (max-width: 1100px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 34px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 18px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 34px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 17px;
+  }
+}
+@media screen and (max-width: 830px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 30px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 788px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 28px;
+  }
+}
+@media screen and (max-width: 708px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 642px) {
+  .hero .hero-leftside {
+    flex-basis: 60%;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 28px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 16px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-description {
+    font-size: 12px;
+    text-align: center;
+    max-width: none;
+  }
+  .hero .hero-leftside button.shop-now {
+    padding: 7px;
+  }
+  .hero .hero-rightside {
+    flex-basis: 40%;
+  }
+  .hero .hero-rightside .hero-images img.hero-image2 {
+    display: none;
+  }
+  .hero .hero-rightside .hero-images img.hero-image1 {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 590px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 26px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 15px;
+  }
+  .hero .hero-leftside button.shop-now {
+    padding: 6px;
+    font-size: 13;
+  }
+}
+@media screen and (max-width: 554px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 24px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 14.5px;
+  }
+}
+@media screen and (max-width: 518px) {
+  .hero {
+    flex-direction: column;
+    min-height: 70dvh;
+  }
+  .hero .hero-leftside {
+    min-height: 30dvh;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 28px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 15px;
+  }
+  .hero .hero-leftside button.shop-now {
+    padding: 6px;
+  }
+  .hero .hero-rightside {
+    min-height: 40dvh;
+  }
+  .hero .hero-rightside div.hero-images {
+    width: 100%;
+    height: 40dvh;
+  }
+  .hero .hero-rightside div.hero-images img {
+    width: 50%;
+    height: 100%;
+  }
+  .hero .hero-rightside div.hero-images .hero-image2 {
+    display: block;
+  }
+}
+@media screen and (max-width: 450px) {
+  .hero {
+    flex-direction: column;
+    min-height: 60dvh;
+  }
+  .hero .hero-leftside {
+    min-height: 25dvh;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 26.5px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 15px;
+  }
+  .hero .hero-leftside button.shop-now {
+    padding: 7px;
+  }
+  .hero .hero-rightside {
+    min-height: 30dvh;
+  }
+  .hero .hero-rightside div.hero-images {
+    width: 100%;
+    height: 35dvh;
+  }
+  .hero .hero-rightside div.hero-images img {
+    width: 45%;
+    height: 100%;
+  }
+  .hero .hero-rightside div.hero-images .hero-image1 {
+    width: 45%;
+  }
+  .hero .hero-rightside div.hero-images .hero-image2 {
+    display: block;
+  }
+}
+@media screen and (max-width: 380px) {
+  .hero .hero-leftside {
+    padding-block: 20px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 25px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 14.5px;
+  }
+}
+@media screen and (max-width: 345px) {
+  .hero .hero-leftside .hero-leftside-text .welcome-note {
+    font-size: 23px;
+  }
+  .hero .hero-leftside .hero-leftside-text .welcome-subnote {
+    font-size: 14px;
+  }
+  .hero .hero-rightside div.hero-images {
+    width: 100%;
+  }
+  .hero .hero-rightside div.hero-images img {
+    width: 30%;
+    height: 100%;
+  }
+  .hero .hero-rightside div.hero-images .hero-image1 {
+    width: 30%;
+  }
+}/*# sourceMappingURL=Hero.css.map */

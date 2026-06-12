@@ -1,0 +1,30 @@
+.related-products {
+  margin-block: 45px;
+}
+.related-products .related-products-title {
+  text-align: center;
+  font-size: x-large;
+  padding-block: 5px;
+}
+.related-products .related-products-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  column-gap: 12px;
+}
+
+@media screen and (max-width: 855px) {
+  .related-products .related-products-display {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 640px) {
+  .related-products .related-products-display {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 390px) {
+  .related-products .related-products-display {
+    grid-template-columns: 1fr 1fr;
+  }
+}/*# sourceMappingURL=RelatedProducts.css.map */

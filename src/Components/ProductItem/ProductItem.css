@@ -1,0 +1,25 @@
+.product-item {
+  color: rgba(51, 51, 51, 0.7);
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.product-item .product-item-image-container {
+  overflow: hidden;
+  width: 100%;
+}
+.product-item .product-item-image-container .product-item-img {
+  transition: 0.3s ease-in-out;
+  width: 100%;
+}
+.product-item .product-item-image-container .product-item-img:hover {
+  transform: scale(1.1);
+}
+.product-item .product-item-name {
+  padding: 3px 0 1px 0;
+  font-size: 13px;
+}
+.product-item .product-item-currency {
+  font-size: 13px;
+  font-weight: 500;
+}/*# sourceMappingURL=ProductItem.css.map */

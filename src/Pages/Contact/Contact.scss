@@ -1,0 +1,276 @@
+.contact {
+    border-top: 1px solid rgba(51, 51, 51, 0.3);
+    min-height: 80vh;
+
+    .contact-title-container {
+        display: flex;
+        gap: 48px;
+
+        .empty {
+            width: 30%;
+        }
+
+        .contact-title {
+            font-size: larger;
+            padding-top: 24px;
+            width: 50%;
+
+        }
+
+    }
+
+    .contact-container {
+        display: flex;
+        gap: 48px;
+        color: rgba(51, 51, 51, 0.7);
+        margin-block: 30px;
+
+        img {
+            height: 400px; //380px;
+            width: 30%;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+            width: 50%;
+            // border:1px solid black;
+
+            .contact-message {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                margin-bottom: 10px;
+                width: 70%;
+
+                .contact-customer-name {
+                    display: flex;
+                    flex-direction: row;
+                    gap: 8px;
+                    width: 100%;
+
+                    input {
+                        width: 50%;
+                    }
+                }
+
+                input,
+                textarea {
+                    padding: 10px 15px;
+                    resize: none;
+                    background-color: transparent;
+                    border: 1px solid rgba(51, 51, 51, 0.7);
+                    font-size: 16px;
+                    outline-color: rgba(51, 51, 51, 0.3);
+
+                    &:placeholder-shown {
+                        font-size: 14px;
+                    }
+                }
+
+                .submit-message {
+                    color: rgba(51, 51, 51, 0.7);
+                    font-size: medium;
+
+                    &:hover {
+                        background-color: rgba(51, 51, 51, 0.7);
+                        color: #f6f6f6;
+                    }
+
+                    &:active {
+                        background-color: rgba(51, 51, 51, 0.5);
+                    }
+                }
+            }
+
+            .contact-location {
+                display: flex;
+                flex-direction: column;
+                margin-bottom: 10px;
+
+                .contact-reach-out {
+                    margin-top: 15px;
+
+                    p {
+                        a {
+                            color: rgba(51, 51, 51, 0.7);
+
+                            &:hover {
+                                color: palevioletred;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+
+    .contact-affiliate-job {
+
+        .affiliate-title {
+            font-size: larger;
+            padding-block: 12px;
+        }
+
+        .affiliate-job {
+            display: flex;
+            flex-direction: column;
+            color: rgba(51, 51, 51, 0.7);
+            gap: 10px;
+
+            .affiliate-job-text {
+                max-width: 80%;
+            }
+
+            button {
+                width: 250px;
+                // padding: 9px 18px;
+                margin-top: 10px;
+                background-color: rgba(51, 51, 51, 0.7);
+                color: #f6f6f6;
+                border: none;
+                padding: 10px 48px;
+                font-size: small;
+                cursor: pointer;
+
+                &:active {
+                    background-color: rgba(51, 51, 51, 0.5);
+                }
+
+            }
+        }
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .contact {
+        .contact-title-container {
+            .empty {
+                width: 37%;
+            }
+
+            .contact-title {
+                width: 53%;
+            }
+
+        }
+
+        .contact-container {
+            width: 100%;
+
+            img {
+                width: 37%;
+            }
+
+            .contact-content {
+                width: 53%;
+
+                .contact-message {
+                    width: 100%;
+                }
+
+                .contact-location {
+                    width: 100%;
+                }
+
+            }
+        }
+
+        .contact-affiliate-job {
+
+            .affiliate-job {
+
+                .affiliate-job-text {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:640px) {
+    .contact {
+        .contact-title-container {
+            gap: 0;
+
+            .empty {
+                display: none;
+            }
+
+            .contact-title {
+                font-size: larger;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        .contact-container {
+            flex-direction: column;
+
+            img {
+                width: 80%;
+                height:60%;
+                display: flex;
+                align-self: center;
+            }
+
+            .contact-content {
+                width: 100%;
+                // border:1px solid black;
+
+                .contact-message {
+                    width: 100%;
+
+                    .contact-customer-name {
+                        width: 100%;
+
+                        input {
+                            width: 50%;
+                        }
+                    }
+                }
+
+                .contact-location {
+                    width: 100%;
+                }
+
+            }
+        }
+
+        .contact-affiliate-job {
+            width: 100%;
+
+            .affiliate-job {
+
+                .affiliate-job-text {
+                    max-width: 100%;
+                }
+
+                button {
+                    width: 250px;
+                    padding: 10px 48px;
+                    font-size: small;
+
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:360px) {
+    .contact {
+
+        .contact-container {
+
+            img {
+                width: 80%;
+                height: 390px;
+            }
+
+
+        }
+    }
+}

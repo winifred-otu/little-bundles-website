@@ -1,0 +1,23 @@
+.app{
+    padding: 0 35px;
+}
+@media screen and (min-width:640px) {
+    .app{
+        padding: 0 5vw;
+    }
+}
+@media screen and (max-width:767.5px) {
+    .app{
+        padding:0vw 5vw;
+    }
+}
+@media screen and (min-width:768px) {
+    .app{
+        padding: 0 7vw; //5vw
+    }
+}
+@media screen and (min-width:1024px) {
+    .app{
+        padding: 0 9vw;
+    }
+}

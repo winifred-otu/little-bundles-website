@@ -1,0 +1,32 @@
+.cart-total {
+  width: 100%;
+}
+.cart-total .cart-total-title {
+  font-size: larger;
+}
+.cart-total .cart-total-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 14px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.cart-total .cart-total-info .cart-subtotal-fee {
+  display: flex;
+  justify-content: space-between;
+}
+.cart-total .cart-total-info .cart-shipping-fee {
+  display: flex;
+  justify-content: space-between;
+}
+.cart-total .cart-total-info .cart-final-total {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 390px) {
+  .cart-total .cart-total-title {
+    font-size: medium;
+  }
+}/*# sourceMappingURL=CartTotal.css.map */

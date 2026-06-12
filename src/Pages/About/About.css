@@ -1,0 +1,178 @@
+.about {
+  border-top: 1px solid rgba(51, 51, 51, 0.3);
+  min-height: 80vh;
+}
+.about .about-title-container {
+  display: flex;
+  gap: 48px;
+}
+.about .about-title-container .empty {
+  width: 30%;
+}
+.about .about-title-container .about-title {
+  font-size: larger;
+  padding-top: 24px;
+  width: 50%;
+}
+.about .about-container {
+  margin-block: 30px;
+  display: flex;
+  gap: 48px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.about .about-container img {
+  height: 400px;
+  width: 30%;
+}
+.about .about-container .about-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  color: rgba(51, 51, 51, 0.7);
+  width: 50%;
+}
+.about .about-container .about-text b {
+  color: rgba(51, 51, 51, 0.7);
+}
+.about .about-container .about-text .about-service {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.about .about-container .about-text .about-service .about-service-container {
+  display: grid;
+  gap: 10px;
+}
+.about .about-container .about-text .about-service .about-service-container .about-service-content {
+  display: flex;
+  gap: 5px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.about .about-what-we-deliver .about-second-title {
+  font-size: larger;
+  padding-block: 12px;
+}
+.about .about-what-we-deliver .what-we-deliver {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: rgba(51, 51, 51, 0.7);
+}
+.about .about-what-we-deliver .what-we-deliver .what-we-deliver-text {
+  max-width: 85%;
+}
+.about .about-what-we-deliver .what-we-deliver .about-categories {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  width: 50%;
+}
+.about .about-what-we-deliver .what-we-deliver .about-categories p {
+  background-color: #f6f6f6;
+  padding: 9px 20px;
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  border-radius: 5px;
+}
+.about .about-what-we-deliver .what-we-deliver .about-categories p:hover {
+  background-color: palevioletred;
+  color: #f6f6f6;
+}
+.about .about-what-we-deliver .what-we-deliver .about-categories a {
+  text-decoration: none;
+  color: rgba(51, 51, 51, 0.7);
+}
+
+@media screen and (max-width: 1024px) {
+  .about .about-title-container .empty {
+    width: 35%;
+  }
+  .about .about-title-container .about-title {
+    width: 55%;
+  }
+  .about .about-container img {
+    height: 400px;
+    width: 35%;
+  }
+  .about .about-container .about-text {
+    width: 55%;
+  }
+  .about .about-container .about-text p {
+    width: 100%;
+  }
+  .about .about-container .about-text .about-service {
+    width: 100%;
+  }
+  .about .about-what-we-deliver .what-we-deliver .what-we-deliver-text {
+    max-width: 100%;
+  }
+  .about .about-what-we-deliver .what-we-deliver .about-categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    width: 70%;
+  }
+}
+@media screen and (max-width: 640px) {
+  .about .about-title-container {
+    gap: 0;
+  }
+  .about .about-title-container .empty {
+    display: none;
+  }
+  .about .about-title-container .about-title {
+    width: 100%;
+    text-align: center;
+  }
+  .about .about-container {
+    flex-direction: column;
+  }
+  .about .about-container img {
+    height: 400px;
+    width: 80%;
+    display: flex;
+    align-self: center;
+    justify-self: center;
+    text-align: center;
+  }
+  .about .about-container .about-text {
+    width: 100%;
+  }
+  .about .about-container .about-text .about-service .about-service-container .about-service-content {
+    padding-left: 15px;
+  }
+  .about .about-what-we-deliver .what-we-deliver .what-we-deliver-text {
+    max-width: 100%;
+  }
+  .about .about-what-we-deliver .what-we-deliver .about-categories {
+    grid-template-columns: 1fr 1fr;
+    width: 85%;
+  }
+}
+@media screen and (max-width: 430px) {
+  .about .about-title {
+    font-size: large;
+  }
+  .about .about-container .about-text {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 360px) {
+  .about .about-what-we-deliver .what-we-deliver .about-categories {
+    width: 100%;
+  }
+  .about .about-what-we-deliver .what-we-deliver .about-categories p {
+    background-color: #f6f6f6;
+    padding: 9px 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+  }
+  .about .about-what-we-deliver .what-we-deliver .about-categories p:hover {
+    background-color: palevioletred;
+    color: #f6f6f6;
+  }
+  .about .about-what-we-deliver .what-we-deliver .about-categories a {
+    text-decoration: none;
+    color: gray;
+  }
+}/*# sourceMappingURL=About.css.map */

@@ -1,0 +1,197 @@
+.collections-container .collections {
+  display: flex;
+  gap: 30px;
+  padding-top: 42px;
+  border-top: 1px solid rgba(51, 51, 51, 0.3);
+}
+.collections-container .collections .filter-options {
+  width: 180px;
+}
+.collections-container .collections .filter-options .filter-options-title {
+  font-size: larger;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.collections-container .collections .filter-options .filter-options-title .filter-arrow {
+  display: none;
+}
+.collections-container .collections .filter-options .filter-options-gender,
+.collections-container .collections .filter-options .hidden-gender {
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  padding-left: 5px;
+  padding-block: 5px;
+  margin-top: 20px;
+}
+.collections-container .collections .filter-options .filter-options-gender .gender-title,
+.collections-container .collections .filter-options .hidden-gender .gender-title {
+  margin-bottom: 10px;
+  font-size: small;
+  font-weight: 600;
+}
+.collections-container .collections .filter-options .filter-options-gender .gender-options,
+.collections-container .collections .filter-options .hidden-gender .gender-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgba(51, 51, 51, 0.8);
+}
+.collections-container .collections .filter-options .filter-options-gender .gender-options p,
+.collections-container .collections .filter-options .hidden-gender .gender-options p {
+  display: flex;
+  gap: 5px;
+}
+.collections-container .collections .filter-options .filter-options-gender .gender-options p input,
+.collections-container .collections .filter-options .hidden-gender .gender-options p input {
+  width: 15px;
+  outline: none;
+}
+.collections-container .collections .filter-options .filter-options-category,
+.collections-container .collections .filter-options .hidden-category {
+  border: 1px solid rgba(51, 51, 51, 0.5);
+  padding-left: 5px;
+  padding-block: 5px;
+  margin-block: 15px;
+}
+.collections-container .collections .filter-options .filter-options-category .category-title,
+.collections-container .collections .filter-options .hidden-category .category-title {
+  margin-bottom: 10px;
+  font-size: small;
+  font-weight: 600;
+}
+.collections-container .collections .filter-options .filter-options-category .category-options,
+.collections-container .collections .filter-options .hidden-category .category-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgba(51, 51, 51, 0.8);
+}
+.collections-container .collections .filter-options .filter-options-category .category-options p,
+.collections-container .collections .filter-options .hidden-category .category-options p {
+  display: flex;
+  gap: 5px;
+}
+.collections-container .collections .filter-options .filter-options-category .category-options p input,
+.collections-container .collections .filter-options .hidden-category .category-options p input {
+  width: 15px;
+  outline: none;
+}
+.collections-container .collections .all-collections {
+  flex: 1;
+}
+.collections-container .collections .all-collections .collections-section {
+  display: flex;
+  justify-content: space-between;
+  line-height: 1.4;
+  margin-bottom: 2px;
+}
+.collections-container .collections .all-collections .collections-section .collections-title {
+  font-size: larger;
+}
+.collections-container .collections .all-collections .collections-section .sort-product {
+  border: 1px solid rgba(51, 51, 51, 0.9);
+  font-size: small;
+  padding: 5px;
+  color: rgba(51, 51, 51, 0.8);
+  outline: none;
+}
+.collections-container .collections .all-collections .collections-section .sort-product option {
+  outline: 1px solid rgba(51, 51, 51, 0.3);
+}
+.collections-container .collections .all-collections .collections-section .sort-product option:hover {
+  background-color: palevioletred;
+  color: #f6f6f6;
+}
+.collections-container .collections .all-collections .display-product {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  row-gap: 20px;
+}
+.collections-container .collections .all-collections .display-product-paginate {
+  display: none;
+}
+.collections-container .collections-page-nav {
+  display: none;
+}
+
+@media screen and (max-width: 870px) {
+  .collections-container .collections .all-collections .display-product {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 640px) {
+  .collections-container .collections .filter-options .filter-options-title .filter-arrow {
+    display: block;
+  }
+  .collections-container .collections .filter-options .filter-options-title .rotate-90 {
+    transform: rotate(180deg);
+  }
+  .collections-container .collections .filter-options .filter-options-gender {
+    display: none;
+  }
+  .collections-container .collections .filter-options .hidden-gender {
+    display: block;
+  }
+  .collections-container .collections .filter-options .filter-options-category {
+    display: none;
+  }
+  .collections-container .collections .filter-options .hidden-category {
+    display: block;
+  }
+  .collections-container .collections .all-collections .display-product {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media screen and (max-width: 524px) {
+  .collections-container .collections {
+    display: grid;
+    grid-template-columns: 0.4fr 1fr;
+    gap: 30px;
+  }
+  .collections-container .collections .filter-options {
+    width: 120px;
+  }
+}
+@media screen and (max-width: 490px) {
+  .collections-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+  .collections-container .collections {
+    grid-template-columns: 0.7fr 1fr;
+  }
+  .collections-container .collections .filter-options {
+    width: 140px;
+  }
+  .collections-container .collections .all-collections .collections-section {
+    display: flex;
+    flex-direction: column;
+  }
+  .collections-container .collections .all-collections .display-product {
+    display: none;
+  }
+  .collections-container .collections .all-collections .display-product-paginate {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    row-gap: 20px;
+  }
+  .collections-container .collections-page-nav {
+    display: block;
+  }
+}
+@media screen and (max-width: 365px) {
+  .collections-container .collections {
+    gap: 25px;
+  }
+  .collections-container .collections .filter-options {
+    width: 115px;
+  }
+}/*# sourceMappingURL=Collections.css.map */

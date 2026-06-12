@@ -1,0 +1,145 @@
+.orders {
+  border-top: 1px solid rgba(51, 51, 51, 0.3);
+  padding-top: 42px;
+  min-height: 80vh;
+}
+.orders .orders-title {
+  font-size: larger;
+  border-bottom: 1px solid rgba(51, 51, 51, 0.5);
+}
+.orders .orders-products .ordered-product-container {
+  padding-block: 16px;
+  border-bottom: 1px solid rgba(51, 51, 51, 0.5);
+  color: rgba(51, 51, 51, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.orders .orders-products .ordered-product-container .ordered-product {
+  display: flex;
+  align-items: start;
+  gap: 18px;
+}
+.orders .orders-products .ordered-product-container .ordered-product .ordered-product-img {
+  width: 60px;
+}
+.orders .orders-products .ordered-product-container .ordered-product-description .ordered-product-name {
+  line-height: 1.5rem;
+  font-weight: 600;
+  font-size: 16px;
+}
+.orders .orders-products .ordered-product-container .ordered-product-description .orders-price-qty-size {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  line-height: 1.4;
+  margin-top: 6px;
+  font-size: 15px;
+  color: rgba(51, 51, 51, 0.9);
+}
+.orders .orders-products .ordered-product-container .ordered-product-description .orders-price-qty-size .ordered-product-price {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: rgba(51, 51, 51, 0.7);
+}
+.orders .orders-products .ordered-product-container .ordered-product-description .orders-date {
+  margin-top: 6px;
+  color: rgba(51, 51, 51, 0.9);
+  font-size: small;
+}
+.orders .orders-products .ordered-product-container .ordered-product-description .orders-date span {
+  color: rgba(51, 51, 51, 0.6);
+}
+.orders .orders-products .ordered-product-container .orders-ship-track {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+.orders .orders-products .ordered-product-container .orders-ship-track .orders-success-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.orders .orders-products .ordered-product-container .orders-ship-track .orders-success-container .orders-bullet {
+  height: 6px;
+  min-width: 6px;
+  background-color: green;
+  border-radius: 50%;
+}
+.orders .orders-products .ordered-product-container .orders-ship-track .orders-success-container .success-shipping-text {
+  font-size: 16px;
+  line-height: 1.5rem;
+}
+.orders .orders-products .ordered-product-container .orders-ship-track .track-orders-btn {
+  border: 1px solid rgba(51, 51, 51, 0.4);
+  color: palevioletred;
+  background-color: transparent;
+  padding: 6px 12px;
+  font-size: small;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.orders .orders-products .ordered-product-container .orders-ship-track .track-orders-btn:active {
+  background-color: palevioletred;
+  color: #f6f6f6;
+  border: 1px solid transparent;
+}
+
+@media screen and (max-width: 970px) {
+  .orders .orders-title {
+    font-size: larger;
+    border-bottom: 1px solid rgba(51, 51, 51, 0.5);
+  }
+  .orders .orders-products .ordered-product-container .ordered-product {
+    display: flex;
+    align-items: start;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product .ordered-product-img {
+    width: 48px;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .ordered-product-name {
+    font-size: 15px;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .orders-price-qty-size {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 9px;
+    line-height: 0.9rem;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .orders-price-qty-size .ordered-product-price {
+    font-size: 15px;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .orders-date {
+    margin-top: 15px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .orders .orders-products .ordered-product-container {
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 12px;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product {
+    width: 100%;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product .ordered-product-img {
+    width: 48px;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .orders-price-qty-size {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+    line-height: 0.9rem;
+  }
+  .orders .orders-products .ordered-product-container .ordered-product-description .orders-date {
+    margin-top: 12px;
+  }
+  .orders .orders-products .ordered-product-container .orders-ship-track {
+    width: 100%;
+  }
+}/*# sourceMappingURL=Orders.css.map */
